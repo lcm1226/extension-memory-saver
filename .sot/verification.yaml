@@ -1,0 +1,12 @@
+schema_version: 1
+status: "active"
+scope: "ros-sot-documents"
+
+canonical_entrypoint:
+  command: "node .sot/ros-sot-verify.mjs"
+  working_directory: "repository_root"
+  required_runtime: "node>=20"
+  mutates_repository: false
+
+notes:
+  - "Declaration alone is not execution evidence or a PASS result."

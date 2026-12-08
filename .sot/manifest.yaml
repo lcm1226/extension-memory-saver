@@ -1,0 +1,113 @@
+schema_version: 1
+standard_version: "2.21.0"
+repository:
+  full_name: "lcm1226/extension-memory-saver"
+
+versioning:
+  current: "2.21.0"
+  supported_legacy:
+    - "2.20.0"
+    - "2.19.0"
+    - "2.18.0"
+    - "2.17.0"
+    - "2.16.0"
+    - "2.15.0"
+    - "2.14.0"
+    - "2.13.0"
+    - "2.12.0"
+    - "2.11.1"
+    - "2.11.0"
+    - "2.10.0"
+    - "2.9.3"
+    - "2.9.2"
+    - "2.9.1"
+    - "2.9.0"
+    - "2.8.0"
+    - "2.7.0"
+    - "2.6.0"
+    - "2.5.0"
+    - "2.4.1"
+  migration_sources:
+    - "2.3.1"
+  pre_adoption_sentinels:
+    - "UNVERIFIED"
+  silent_upgrade: false
+  pre_adoption_requires_repository_audit: true
+  pre_adoption_requires_fresh_authorization: true
+  pre_adoption_audit_schema: 2
+  pre_adoption_authority_snapshot_schema: 1
+  pre_adoption_requires_trusted_source_declaration: true
+  pre_adoption_requires_structured_authority_snapshot: true
+  migration_requires_repository_audit: true
+  migration_requires_fresh_authorization: true
+  migration_requires_trusted_source_version: true
+
+managed_update:
+  schema_version: 1
+  mode: "pull_request"
+  owner_repository: "lcm1226/repository-operating-standard"
+  merge_policy: "automatic_routine_updates"
+  requires_repository_audit: true
+  requires_exact_head_binding: true
+  requires_manifest_digest_binding: true
+  requires_repository_native_verification: true
+  hosted_actions_authorized_by_opt_in: false
+  branch_deletion_authorized_by_opt_in: false
+  provider_settings_authorized_by_opt_in: false
+
+live_authority:
+  canonical_branch_source: repository_bootstrap
+  branch_head_source: github_live_metadata
+  pull_request_source: github_live_metadata
+  check_review_source: github_live_metadata
+
+source_of_truth:
+  operating_rules:
+    root: "AGENTS.md"
+    nested: []
+  index: "docs/SOT_INDEX.md"
+  current_state: "docs/CURRENT_STATE.md"
+  roadmap: "docs/ROADMAP.md"
+  verification_contract: ".sot/verification.yaml"
+
+classification:
+  same_class_conflict: "SOT_CONFLICT"
+  local_unpublished: "LOCAL_UNPUBLISHED"
+  state_drift: "STATE_DRIFT"
+  state_drift_unresolved: "STATE_DRIFT_UNRESOLVED"
+  bootstrap_missing: "BOOTSTRAP_MISSING"
+  unverified: "UNVERIFIED"
+  pre_adoption: "PRE_ADOPTION"
+
+ownership:
+  live_github_metadata: "exact refs, PR/check/review mechanics"
+  bootstrap: "canonical branch discovery and initial SoT paths"
+  manifest: "machine-readable SoT mapping and managed-update opt-in policy"
+  agents: "repository procedure, scope, safety, authorization boundaries"
+  sot_index: "document authority and lifecycle"
+  current_state: "current semantic state, blocker/review debt, acceptance, next gate"
+  roadmap: "future milestone order, dependencies, acceptance intent"
+  verification_contract: "repository-native verification entrypoint declaration"
+  historical_material: "dated provenance only unless explicitly reclassified"
+
+policies:
+  bootstrap_paths_are_executable_contract: true
+  local_only_is_canonical: false
+  historical_approval_is_current_authorization: false
+  pre_adoption_sentinel_is_version: false
+  pre_adoption_requires_separate_authorization: true
+  live_review_mechanics_owner: github_live_metadata
+  cleanup_requires_separate_approval: true
+  semantic_state_transition_convergence: true
+  single_current_fact_invariant: true
+  current_projection_non_authoritative_by_default: true
+  candidate_state_convergence: true
+  parallel_canonical_writer_preflight: true
+  merge_reconciliation_default: "same_pull_request"
+  merge_transaction_completion_requires_semantic_terminal_outcome: true
+  merge_unrelated_mutation_authorized_by_default: false
+  implementation_integration_is_operator_acceptance: false
+  hosted_workflow_pre_runner_failure: "HOSTED_WORKFLOW_PRE_RUNNER_FAILURE"
+  managed_update_opt_in_required: true
+  managed_update_merge_authorized_by_opt_in: false
+  managed_update_hosted_actions_authorized_by_opt_in: false
