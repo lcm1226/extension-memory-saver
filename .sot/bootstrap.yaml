@@ -1,4 +1,4 @@
-repository_operating_standard: "2.21.0"
+repository_operating_standard: "2.22.0"
 repository: "lcm1226/extension-memory-saver"
 canonical_engineering_branch: "spike/profile-clone-renderer-delta"
 manifest_path: ".sot/manifest.yaml"
