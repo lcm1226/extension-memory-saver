@@ -1,6 +1,6 @@
 # Repository operating instructions
 
-This repository uses Repository Operating Standard v2.21.0.
+This repository uses the Repository Operating Standard version declared in `.sot/bootstrap.yaml`.
 
 ## Repository-first cold start
 
